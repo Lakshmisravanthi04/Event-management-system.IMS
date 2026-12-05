@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organizer Portal - Event Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Organizer Management Dashboard</h1>
+    <p>Create events and monitor participant registrations</p>
+    <div class="nav-link">
+      <a href="index.html">&larr; Back to Participant Portal</a>
+    </div>
+  </header>
+
+  <main class="dashboard-grid">
+    <!-- Left: Create Event -->
+    <section class="card">
+      <h2>Create New Event</h2>
+      <form id="eventForm">
+        <input id="eventName" type="text" placeholder="Event Name" required>
+        <input id="category" type="text" placeholder="Category" required>
+        <input id="date" type="date" required>
+        <input id="venue" type="text" placeholder="Venue" required>
+        <input id="capacity" type="number" placeholder="Capacity" min="1" required>
+        <input id="organizer" type="text" placeholder="Organizer Name" required>
+        <button type="submit">Add Event</button>
+      </form>
+      <p id="message" class="status-msg"></p>
+    </section>
+
+    <!-- Right: Registrations Report -->
+    <section class="card">
+      <h2>Registrations Analytics Report</h2>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Participant</th>
+              <th>Email</th>
+              <th>Event ID</th>
+            </tr>
+          </thead>
+          <tbody id="registrationTableBody">
+            <tr><td colspan="3">Loading reports...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="organizer.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Participant Portal - Event Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Event Participant Portal</h1>
+    <p>Browse upcoming events and register your spot</p>
+    <div class="nav-link">
+      <a href="organizer.html">Switch to Organizer Login &rarr;</a>
+    </div>
+  </header>
+
+  <main class="single-column">
+    <!-- Participant Registration Section -->
+    <section class="card">
+      <h2>Register for an Event</h2>
+      <form id="registrationForm">
+        <input id="participantName" type="text" placeholder="Full Name" required>
+        <input id="email" type="email" placeholder="Email Address" required>
+        <input id="phone" type="text" placeholder="Phone Number" required>
+        <select id="eventSelect" required>
+          <option value="">-- Select Event --</option>
+        </select>
+        <button type="submit">Complete Registration</button>
+      </form>
+      <p id="regMessage" class="status-msg"></p>
+    </section>
+
+    <!-- Available Events Section -->
+    <section class="card">
+      <h2>Available Events</h2>
+      <div id="eventList" class="cards-container">Loading events...</div>
+    </section>
+  </main>
+
+  <script src="participant.js"></script>
+</body>
+</html>  
